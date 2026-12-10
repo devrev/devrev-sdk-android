@@ -1,4 +1,4 @@
-val sdk_version = "2.4.3"
+val sdk_version = "2.4.4"
 
 extra["versions"] = mapOf(
     "androidx.core" to "androidx.core:core-ktx:1.9.0",
