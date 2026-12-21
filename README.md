@@ -896,6 +896,17 @@ To check if on-demand sessions are enabled, use:
     ```java
     DevRevObservabilityExtKt.areOnDemandSessionsEnabled(DevRev.INSTANCE);
     ```
+
+To check if automatic masking is enabled, use:
+
+- Kotlin
+    ```kotlin
+    DevRev.isAutoMaskingEnabled
+    ```
+- Java
+    ```java
+    DevRevObservabilityExtKt.isAutoMaskingEnabled(DevRev.INSTANCE);
+    ```
     
 #### Async config fetch
 
